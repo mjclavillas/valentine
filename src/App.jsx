@@ -1,6 +1,7 @@
 import { React, useState } from "react";
 import "./index.css";
 import Hearts from "./Hearts";
+import { Analytics } from "@vercel/analytics/react";
 
 const image = [
   {
@@ -94,6 +95,7 @@ const App = () => {
 
         <Hearts />
       </div>
+      <Analytics />
     </div>
   );
 };
