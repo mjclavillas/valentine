@@ -1,6 +1,6 @@
 # 💖 Interactive Valentine's Rizz Web App
 
-A playful, interactive React application designed to ask that all-important question: "Will you be my Valentine?" This project features a "dodging" No button (impossible to click!), smooth image transitions, and a custom particle system that rains hearts upon a successful "Yes."
+A playful, interactive React application designed to ask that all-important question: "Will you be my Valentine?" This project features a "dodging" No button (impossible to click!), smooth image transitions, and a custom particle sysgittem that rains hearts upon a successful "Yes."
 
 ---
 
@@ -55,3 +55,7 @@ npm start
 - Hearts.js: The engine for the floating heart particles.
 
 - index.css: Custom CSS for the heart shapes and global styles.
+
+## 🌐 Live Demo
+
+- You can view the live version of this app here: https://valentine-tawny-mu.vercel.app/
